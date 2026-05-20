@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magnificent-code-592514.framer.app/sitemap.xml
